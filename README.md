@@ -1,11 +1,9 @@
-<h1 align="center">Hi 👋, I'm Marc Fernández</h1>
-
-<h3 align="center">
-  Junior Software Developer · AI & Big Data Master's Student
-</h3>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:112a46,100:36BCF7&text=Marc%20Fern%C3%A1ndez&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Junior%20Software%20Developer%20%C2%B7%20AI%20and%20Big%20Data&descSize=22&descAlignY=60&animation=fadeIn" alt="Marc Fernández · Junior Software Developer · AI and Big Data" width="100%" />
+</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Junior+Software+Developer;Machine+Learning+%26+Data+with+Python;Mobile+apps%2C+backends+and+games;Master%27s+in+AI+%26+Big+Data+%40+Stucom" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I+build+things+end+to+end;Machine+Learning+%26+Data+with+Python;Android+apps+and+Spring+Boot+APIs;Master%27s+in+AI+%26+Big+Data+%40+Stucom" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -22,12 +20,18 @@
 
 I'm a **Junior Software Developer** from **Terrassa, Barcelona 🇪🇸**. I graduated in **Multiplatform Application Development (DAM)** and I'm now studying the **Master's in Artificial Intelligence & Big Data** at **Stucom Pelai**.
 
-I like building things end to end: from **Android apps and Spring Boot APIs** to **machine learning models, data pipelines and browser games** that people can actually play.
+I like building things end to end: from **Android apps and Spring Boot APIs** to **machine learning models and data pipelines**.
 
 - 🔭 **Currently:** a data-center site viability model and a delivery-route optimiser, both in Python
 - 🌱 **Learning:** machine learning, data engineering, Docker & monitoring
-- 🎮 **For fun:** designing narrative and puzzle games for the web
+- 🎮 **In my free time:** small narrative and puzzle games for the web
 - 🌍 **Languages:** Spanish · Catalan · English
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Master's_projects-3-8B5CF6?style=flat-square" alt="Master's projects" />
+  <img src="https://img.shields.io/badge/Android_%26_backend_projects-4-2EA44F?style=flat-square" alt="App projects" />
+  <img src="https://img.shields.io/badge/International_internship-Germany-F59E0B?style=flat-square" alt="Internship" />
+</p>
 
 ---
 
@@ -90,16 +94,6 @@ Predicts a movie's **IMDb rating** from its metadata (year, runtime, votes, awar
 </td>
 </tr>
 </table>
-
----
-
-## 🎮 Games You Can Play in Your Browser
-
-| Game | What it is | Play |
-|---|---|---|
-| 🔎 **Alba no contesta** | Investigation game: search a missing girl's laptop and connect the clues to solve the case | [▶️ Play](https://marcfg2002.github.io/alba-no-contesta/) · [Code](https://github.com/marcfg2002/alba-no-contesta) |
-| 🕯️ **Mansión Medianoche** | Logic-deduction detective puzzles, installable as a mobile app (PWA) | [▶️ Play](https://marcfg2002.github.io/mansion-medianoche/) · [Code](https://github.com/marcfg2002/mansion-medianoche) |
-| 🍳 **Guerra de Fogones** | Restaurant idle game where you compete with rival restaurants on price (Three.js, PWA) | [▶️ Play](https://marcfg2002.github.io/guerra-de-fogones/) · [Code](https://github.com/marcfg2002/guerra-de-fogones) |
 
 ---
 
@@ -196,7 +190,7 @@ Also: [🐳 Docker monitoring stack](https://github.com/marcfg2002/practica-dock
 
 ## 🎓 Education & Experience
 
-| | |
+| Program | Where & when |
 |---|---|
 | 🤖 **Master's in Artificial Intelligence & Big Data** (official VET specialisation course, 600 h) | Stucom Pelai, Barcelona · 2026 – 2027 · *in progress* |
 | 🎓 **Higher Technician in Multiplatform App Development (DAM)** | Stucom Pelai, Barcelona · Graduated 2026 |
@@ -224,6 +218,22 @@ Also: [🐳 Docker monitoring stack](https://github.com/marcfg2002/practica-dock
 - **Systems & backend:** Spring Boot, REST APIs, web services, multithreading, sockets, ERP/CRM with Odoo
 - **Game development:** Unity, 2D games, multiplayer networking, game architecture
 - **Professional:** Git, teamwork, testing with Postman, entrepreneurship
+
+</details>
+
+---
+
+## 🎲 Side Projects
+
+<details>
+<summary><b>🎮 Hobby: small web games I make in my free time (click to expand)</b></summary>
+<br/>
+
+| Game | What it is | Links |
+|---|---|---|
+| 🔎 **Alba no contesta** | Investigation game: dig through a missing student's laptop, question eight suspects and connect the clues to solve the case | [▶️ Play](https://marcfg2002.github.io/alba-no-contesta/) · [Code](https://github.com/marcfg2002/alba-no-contesta) |
+| 🕯️ **Mansión Medianoche** | Logic-deduction detective puzzles with chapters, a daily case and achievements (PWA) | [▶️ Play](https://marcfg2002.github.io/mansion-medianoche/) · [Code](https://github.com/marcfg2002/mansion-medianoche) |
+| 🍳 **Guerra de Fogones** | 3D restaurant idle game where you beat rival restaurants on price, built with Three.js (PWA) | [▶️ Play](https://marcfg2002.github.io/guerra-de-fogones/) · [Code](https://github.com/marcfg2002/guerra-de-fogones) |
 
 </details>
 
