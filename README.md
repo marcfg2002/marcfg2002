@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/marcfdz/"><img src="https://img.shields.io/badge/LinkedIn-marcfdz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:marcfg2002@gmail.com"><img src="https://img.shields.io/badge/Email-marcfg2002%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Location-Barcelona%2C%20Spain-36BCF7?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
   <img src="https://img.shields.io/badge/Open%20to-Opportunities-2EA44F?style=for-the-badge" alt="Open to opportunities" />
@@ -24,12 +25,6 @@ I like building things end to end: from **Android apps and Spring Boot APIs** to
 - 🌱 **Learning:** machine learning and data engineering
 - 🎮 **In my free time:** small narrative and puzzle games for the web
 - 🌍 **Languages:** Spanish · Catalan · English
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Master's_projects-3-8B5CF6?style=flat-square" alt="Master's projects" />
-  <img src="https://img.shields.io/badge/Software_projects-5-2EA44F?style=flat-square" alt="Software projects" />
-  <img src="https://img.shields.io/badge/International_internship-Germany-F59E0B?style=flat-square" alt="Internship" />
-</p>
 
 ---
 
@@ -49,6 +44,8 @@ Big Data platform that evaluates **where in Spain it makes sense to build a data
 - Viability classifier comparing logistic regression, Random Forest and gradient boosting, plus a **municipality ranking**
 - Exploratory dashboard and scenario simulator in **Streamlit**
 
+👤 **My part:** data ingestion from public sources into the Bronze layer (INE, SEPE, REE, AEMET/Open-Meteo, OSM, PeeringDB, seismicity…), data cleaning for the model and the train/validation/test split, and the technical documentation.
+
 `Python` · `pandas` · `DuckDB` · `scikit-learn` · `Streamlit` · `Plotly`
 
 [**View repository →**](https://github.com/Kiddgoby/CPD-Site-Optimizer)
@@ -67,6 +64,8 @@ Delivery-planning platform for perishable goods. It calculates **optimal routes*
 - Real road distances with **OSRM**
 - Bronze → Gold data layers from a MySQL database
 - Interactive simulator in **Streamlit** + tests
+
+👤 **My part:** loading the MySQL database, the road-distance matrix with OSRM, and the Streamlit simulator connected to the route optimiser.
 
 `Python` · `pandas` · `Streamlit` · `OSRM` · `MySQL` · `pytest`
 
@@ -106,6 +105,8 @@ Predicts a movie's **IMDb rating** from its metadata (year, runtime, votes, awar
 
 Full-stack mobile experience that turns your phone into a fictional operating system, mixing storytelling, puzzles and hardware mechanics (accelerometer, charging state).
 
+👤 **My part:** the fake OS and system-update screens (accelerometer and charger mechanics), login and registration, and moving the app's logic into ViewModels. In the API: Google login, JWT sessions, BCrypt password hashing and the ranking.
+
 `Kotlin` · `Jetpack Compose` · `Spring Boot` · `JWT`
 
 [Frontend](https://github.com/EricRodriguezRojo/Cocky_Camel_Room404_FE) · [Backend](https://github.com/EricRodriguezRojo/Cocky_Camel_Room404_BE)
@@ -117,6 +118,8 @@ Full-stack mobile experience that turns your phone into a fictional operating sy
 **Full-stack · team**
 
 Android app and REST API to manage a hospital's nursing staff: login and registration, nurse directory with search, and profiles, backed by a shared cloud MySQL database and a CI pipeline.
+
+👤 **My part:** the nurse REST API (create, read, update, delete and login), the GitHub Actions CI, and the login, registration, search and nurse-list screens in the app.
 
 `Kotlin` · `Jetpack Compose` · `Retrofit` · `Spring Boot` · `Hibernate` · `MySQL` · `GitHub Actions CI`
 
@@ -156,7 +159,9 @@ Unity platformer with accounts, cloud saves, global ranking, level progression a
 ### 👕 ROAP ERP
 **Web ERP · team**
 
-ERP for a clothing company: users and modules, customer orders with shipments and returns, and supplier orders, with role-based access per department.
+ERP for a clothing company: users and modules, customer orders with shipments and returns, supplier orders and inventory, with role-based access per department.
+
+👤 **My part:** the supplier-orders module (orders, garments and categories). In 2026 I upgraded it to Spring Boot 3.5, fixed its security and added the inventory and password-recovery features.
 
 `Java` · `Spring Boot` · `Spring Security` · `Thymeleaf` · `MySQL`
 
@@ -202,7 +207,7 @@ ERP for a clothing company: users and modules, customer orders with shipments an
 
 | Program | Where & when |
 |---|---|
-| 🤖 **Master's in Artificial Intelligence & Big Data** (official VET specialisation course, 600 h) | Stucom Pelai, Barcelona · 2026 – 2027 · *in progress* |
+| 🤖 **Master's in Artificial Intelligence & Big Data** (official VET specialisation course, 600 h) | Stucom Pelai, Barcelona · Sept 2026 – 2027 · *in progress* |
 | 🎓 **Higher Technician in Multiplatform App Development (DAM)** | Stucom Pelai, Barcelona · Graduated 2026 |
 | 🇩🇪 **Programming Internship — HTS Electronic** | Filsum, Germany · 2023 |
 
