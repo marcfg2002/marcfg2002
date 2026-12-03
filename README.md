@@ -113,14 +113,14 @@ Full-stack mobile experience that turns your phone into a fictional operating sy
 </td>
 <td width="50%" valign="top">
 
-### 🏥 HOSPITAL NURSE API
-**Backend · team**
+### 🏥 HOSPITAL NURSE APP
+**Full-stack · team**
 
-REST API for hospital nurses to manage staff and record **patients' vital signs** during visits, with login, a shared cloud MySQL database and automated tests.
+Android app and REST API for hospital nurses: login and registration, nurse directory and search, profiles, and recording **patients' vital signs** during visits, backed by a shared cloud MySQL database.
 
-`Spring Boot` · `Hibernate` · `MySQL` · `GitHub Actions CI`
+`Kotlin` · `Jetpack Compose` · `Retrofit` · `Spring Boot` · `Hibernate` · `MySQL` · `GitHub Actions CI`
 
-[View repository](https://github.com/EricRodriguezRojo/Cocky_Camel_Hospital)
+[Frontend](https://github.com/EricRodriguezRojo/Cocky_Camel_FE) · [Backend](https://github.com/EricRodriguezRojo/Cocky_Camel_Hospital)
 
 </td>
 </tr>
