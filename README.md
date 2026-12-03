@@ -116,7 +116,7 @@ Full-stack mobile experience that turns your phone into a fictional operating sy
 ### 🏥 HOSPITAL NURSE APP
 **Full-stack · team**
 
-Android app and REST API for hospital nurses: login and registration, nurse directory and search, profiles, and recording **patients' vital signs** during visits, backed by a shared cloud MySQL database.
+Android app and REST API to manage a hospital's nursing staff: login and registration, nurse directory with search, and profiles, backed by a shared cloud MySQL database and a CI pipeline.
 
 `Kotlin` · `Jetpack Compose` · `Retrofit` · `Spring Boot` · `Hibernate` · `MySQL` · `GitHub Actions CI`
 
