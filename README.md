@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://marcfg2002.github.io"><img src="https://img.shields.io/badge/Portfolio-marcfg2002.github.io-3D3DF5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/marcfdz/"><img src="https://img.shields.io/badge/LinkedIn-marcfdz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:marcfg2002@gmail.com"><img src="https://img.shields.io/badge/Email-marcfg2002%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Location-Barcelona%2C%20Spain-36BCF7?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
@@ -131,7 +132,7 @@ Android app and REST API to manage a hospital's nursing staff: login and registr
 <td width="50%" valign="top">
 
 ### 📱 BERGANTS
-**Android app · published on Google Play**
+**Android app · team**
 
 App to run a **colla castellera**: rehearsals and performances with attendance, members, coach seats and car-sharing, news and notifications, with admin and member roles. Modernized in 2026 to SDK 36.
 
