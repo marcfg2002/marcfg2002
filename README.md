@@ -7,9 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:marcfg2002@gmail.com">
-    <img src="https://img.shields.io/badge/Email-marcfg2002%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <a href="mailto:marcfg2002@gmail.com"><img src="https://img.shields.io/badge/Email-marcfg2002%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Location-Barcelona%2C%20Spain-36BCF7?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
   <img src="https://img.shields.io/badge/Open%20to-Opportunities-2EA44F?style=for-the-badge" alt="Open to opportunities" />
 </p>
