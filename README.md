@@ -210,7 +210,7 @@ ERP for a clothing company: users and modules, customer orders with shipments an
 |---|---|
 | 🤖 **Master's in Artificial Intelligence & Big Data** (official VET specialisation course, 600 h) | Stucom Pelai, Barcelona · Sept 2026 – 2027 · *in progress* |
 | 🎓 **Higher Technician in Multiplatform App Development (DAM)** | Stucom Pelai, Barcelona · Graduated 2026 |
-| 🇩🇪 **Programming Internship — HTS Electronic** | Filsum, Germany · 2023 |
+| 🇩🇪 **Programming Internship — HTH Sinus Electronic** | Filsum, Germany · 2023 |
 
 <details open>
 <summary><b>🤖 What I'm studying in the AI & Big Data Master's</b></summary>
