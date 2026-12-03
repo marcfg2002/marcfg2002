@@ -91,6 +91,25 @@ Predicts a movie's **IMDb rating** from its metadata (year, runtime, votes, awar
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🛒 Amazon Sentiment Analysis
+**Master's NLP project · team**
+
+Classifies Spanish Amazon reviews as **negative, neutral or positive** with **transfer learning**, and justifies the model choice with a fair comparison.
+
+- Pretrained Spanish Transformers (**BETO**, **DistilBERT-es**, multilingual **MiniLM**) with a hand-built **PyTorch** classification head
+- Compared against a **TF-IDF + logistic regression** baseline on 13,500 balanced reviews
+- Winner chosen by validation **macro F1**, confirmed on test, then **partially fine-tuned**
+- **Streamlit** dashboard: paste reviews or upload a CSV and get the sentiment split and average polarity
+
+`Python` · `PyTorch` · `Hugging Face Transformers` · `scikit-learn` · `pandas` · `Streamlit`
+
+[**View repository →**](https://github.com/marcfg2002/Amazon-Sentiment-Analysis)
+
+</td>
+</tr>
 </table>
 
 ---
@@ -183,7 +202,7 @@ ERP for a clothing company: users and modules, customer orders with shipments an
 
 **AI, Data & Databases**
 <p>
-  <img src="https://skillicons.dev/icons?i=sklearn,mysql,postgres,mongodb,firebase" alt="Data" />
+  <img src="https://skillicons.dev/icons?i=pytorch,sklearn,mysql,postgres,mongodb,firebase" alt="Data" />
   <br/>
   <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
@@ -218,7 +237,7 @@ ERP for a clothing company: users and modules, customer orders with shipments an
 
 | Module | Applied in |
 |---|---|
-| AI Models · Machine Learning Systems · AI Programming | [IMDb Score Predictor](https://github.com/marcfg2002/IMDB-SCORE-PREDICTOR), [CPD Site Optimizer](https://github.com/Kiddgoby/CPD-Site-Optimizer) |
+| AI Models · Machine Learning Systems · AI Programming | [IMDb Score Predictor](https://github.com/marcfg2002/IMDB-SCORE-PREDICTOR), [CPD Site Optimizer](https://github.com/Kiddgoby/CPD-Site-Optimizer), [Amazon Sentiment Analysis](https://github.com/marcfg2002/Amazon-Sentiment-Analysis) |
 | Big Data Systems · Applied Big Data | [CPD Site Optimizer](https://github.com/Kiddgoby/CPD-Site-Optimizer), [IA Delivery Routes](https://github.com/marcfg2002/IA-Delivery-Routes) |
 | AI & Big Data Project | Four real-world cases: data-center energy viability, AI medical diagnosis, financial prediction & classification, and AI delivery-route optimisation |
 
