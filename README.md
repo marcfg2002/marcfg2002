@@ -129,7 +129,7 @@ Full-stack mobile experience that turns your phone into a fictional operating sy
 
 `Kotlin` · `Jetpack Compose` · `Spring Boot` · `JWT`
 
-[Frontend](https://github.com/EricRodriguezRojo/Cocky_Camel_Room404_FE) · [Backend](https://github.com/EricRodriguezRojo/Cocky_Camel_Room404_BE)
+[Frontend](https://github.com/EricRodriguezRojo/Cocky_Camel_Room404_FE) · [Backend](https://github.com/EricRodriguezRojo/Cocky_Camel_Room404_BE) · [🎥 Video: demo and walkthrough (EN)](https://drive.google.com/file/d/1gZ5GRoKJUIE9CKTvATkmYlKITGP0Quy_/view)
 
 </td>
 <td width="50%" valign="top">
@@ -169,7 +169,7 @@ Unity platformer with accounts, cloud saves, global ranking, level progression a
 
 `Unity` · `C#` · `Unity Transport` · `PHP` · `MySQL`
 
-[View repository](https://github.com/marcfg2002/DragonGoldRun)
+[View repository](https://github.com/marcfg2002/DragonGoldRun) · [🎥 Code walkthrough, part 1](https://youtu.be/zuDxb9kq8nA) · [part 2](https://youtu.be/knrEjpr2XFY)
 
 </td>
 </tr>
