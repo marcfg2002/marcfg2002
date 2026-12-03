@@ -18,7 +18,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Junior Software Developer** from **Terrassa, Barcelona 🇪🇸**. I graduated in **Multiplatform Application Development (DAM)** and I'm now studying the **Master's in Artificial Intelligence & Big Data** at **Stucom Pelai**.
+I'm a **Junior Software Developer** from **Terrassa, Barcelona**. I graduated in **Multiplatform Application Development (DAM)** and I'm now studying the **Master's in Artificial Intelligence & Big Data** at **Stucom Pelai**.
 
 I like building things end to end: from **Android apps and Spring Boot APIs** to **machine learning models and data pipelines**.
 
