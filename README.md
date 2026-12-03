@@ -102,7 +102,9 @@ Classifies Spanish Amazon reviews as **negative, neutral or positive** with **tr
 - Pretrained Spanish Transformers (**BETO**, **DistilBERT-es**, multilingual **MiniLM**) with a hand-built **PyTorch** classification head
 - Compared against a **TF-IDF + logistic regression** baseline on 13,500 balanced reviews
 - Winner chosen by validation **macro F1**, confirmed on test, then **partially fine-tuned**
-- **Streamlit** dashboard: paste reviews or upload a CSV and get the sentiment split and average polarity
+- **Streamlit** dashboard: read reviews from a URL or paste them, and get the sentiment split, average polarity and a card per review
+
+👤 **My part:** adapting the teacher's base (YouTube comments) to Amazon reviews, and the model comparison: I tested the TF-IDF baseline and the three Transformers under the same conditions and chose the best one by validation macro F1.
 
 `Python` · `PyTorch` · `Hugging Face Transformers` · `scikit-learn` · `pandas` · `Streamlit`
 
