@@ -27,7 +27,7 @@ I like building things end to end: from **Android apps and Spring Boot APIs** to
 
 <p align="center">
   <img src="https://img.shields.io/badge/Master's_projects-3-8B5CF6?style=flat-square" alt="Master's projects" />
-  <img src="https://img.shields.io/badge/Android_%26_backend_projects-4-2EA44F?style=flat-square" alt="App projects" />
+  <img src="https://img.shields.io/badge/Software_projects-5-2EA44F?style=flat-square" alt="Software projects" />
   <img src="https://img.shields.io/badge/International_internship-Germany-F59E0B?style=flat-square" alt="Internship" />
 </p>
 
@@ -128,11 +128,11 @@ Android app and REST API for hospital nurses: login and registration, nurse dire
 <td width="50%" valign="top">
 
 ### 📱 BERGANTS
-**Android app**
+**Android app · published on Google Play**
 
-App to run a **colla castellera**: members, rehearsals and performances, attendance, transport and news, with role-based access.
+App to run a **colla castellera**: rehearsals and performances with attendance, members, coach seats and car-sharing, news and notifications, with admin and member roles. Modernized in 2026 to SDK 36.
 
-`Java` · `Android` · `Firebase Auth` · `Firestore`
+`Kotlin` · `Android` · `Firebase Auth` · `Firestore` · `Navigation`
 
 [View repository](https://github.com/marcfg2002/AppBergans)
 
@@ -142,17 +142,41 @@ App to run a **colla castellera**: members, rehearsals and performances, attenda
 ### 🐉 DRAGON GOLD RUN
 **2D online game**
 
-Unity game with accounts, server-side saves, global ranking, level progression and host/client multiplayer.
+Unity platformer with accounts, cloud saves, global ranking, level progression and a 1v1 LAN multiplayer race.
 
-`Unity` · `C#` · `Networking`
+`Unity` · `C#` · `Unity Transport` · `PHP` · `MySQL`
 
 [View repository](https://github.com/marcfg2002/DragonGoldRun)
 
 </td>
 </tr>
-</table>
+<tr>
+<td width="50%" valign="top">
 
-Also: [🐳 Docker monitoring stack](https://github.com/marcfg2002/practica-docker-monitorizacion) with Prometheus, Node Exporter and Grafana.
+### 👕 ROAP ERP
+**Web ERP · team**
+
+ERP for a clothing company: users and modules, customer orders with shipments and returns, and supplier orders, with role-based access per department.
+
+`Java` · `Spring Boot` · `Spring Security` · `Thymeleaf` · `MySQL`
+
+[View repository](https://github.com/marcfg2002/roapOK)
+
+</td>
+<td width="50%" valign="top">
+
+### 🐳 Docker Monitoring
+**DevOps practice**
+
+Monitoring stack with Prometheus collecting host metrics from Node Exporter and Grafana dashboards, all started with Docker Compose.
+
+`Docker` · `Prometheus` · `Grafana`
+
+[View repository](https://github.com/marcfg2002/practica-docker-monitorizacion)
+
+</td>
+</tr>
+</table>
 
 ---
 
