@@ -59,7 +59,7 @@ Big Data platform that evaluates **where in Spain it makes sense to build a data
 <td width="50%" valign="top">
 
 ### 🚚 IA Delivery Routes
-**Master's project · team of 3**
+**Master's project · team of 3 · 🚧 in progress**
 
 Delivery-planning platform for perishable goods. It calculates **optimal routes** from Mataró to customers in Spain, Portugal and Andorra and the **minimum truck fleet** needed so no order expires.
 
