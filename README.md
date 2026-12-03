@@ -21,7 +21,7 @@ I'm a **Junior Software Developer** from **Terrassa, Barcelona 🇪🇸**. I gra
 I like building things end to end: from **Android apps and Spring Boot APIs** to **machine learning models and data pipelines**.
 
 - 🔭 **Currently:** a data-center site viability model and a delivery-route optimiser, both in Python
-- 🌱 **Learning:** machine learning, data engineering, Docker & monitoring
+- 🌱 **Learning:** machine learning and data engineering
 - 🎮 **In my free time:** small narrative and puzzle games for the web
 - 🌍 **Languages:** Spanish · Catalan · English
 
@@ -151,7 +151,7 @@ Unity platformer with accounts, cloud saves, global ranking, level progression a
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 ### 👕 ROAP ERP
 **Web ERP · team**
@@ -161,18 +161,6 @@ ERP for a clothing company: users and modules, customer orders with shipments an
 `Java` · `Spring Boot` · `Spring Security` · `Thymeleaf` · `MySQL`
 
 [View repository](https://github.com/marcfg2002/roapOK)
-
-</td>
-<td width="50%" valign="top">
-
-### 🐳 Docker Monitoring
-**DevOps practice**
-
-Monitoring stack with Prometheus collecting host metrics from Node Exporter and Grafana dashboards, all started with Docker Compose.
-
-`Docker` · `Prometheus` · `Grafana`
-
-[View repository](https://github.com/marcfg2002/practica-docker-monitorizacion)
 
 </td>
 </tr>
@@ -205,7 +193,7 @@ Monitoring stack with Prometheus collecting host metrics from Node Exporter and 
 
 **DevOps & Tools**
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,grafana,prometheus,postman,figma" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma" alt="Tools" />
 </p>
 
 ---
