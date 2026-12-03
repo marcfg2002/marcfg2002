@@ -1,396 +1,244 @@
 <h1 align="center">Hi 👋, I'm Marc Fernández</h1>
 
 <h3 align="center">
-  Junior Software Developer · DAM Graduate · AI & Big Data Student
+  Junior Software Developer · AI & Big Data Master's Student
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=26&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Hi%2C+I%27m+Marc+Fern%C3%A1ndez+%F0%9F%91%8B;Junior+Software+Developer;Building+apps%2C+backends+and+games;DAM+Graduate+%C2%B7+AI+%26+Big+Data+Student" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Junior+Software+Developer;Machine+Learning+%26+Data+with+Python;Mobile+apps%2C+backends+and+games;Master%27s+in+AI+%26+Big+Data+%40+Stucom" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/marcfg2002">
-    <img src="https://img.shields.io/badge/GitHub-marcfg2002-181717?style=for-the-badge&logo=github">
-  </a>
   <a href="mailto:marcfg2002@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
+    <img src="https://img.shields.io/badge/Email-marcfg2002%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=marcfg2002&label=Profile%20Views&color=36BCF7&style=flat-square" />
+  <img src="https://img.shields.io/badge/Location-Barcelona%2C%20Spain-36BCF7?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+  <img src="https://img.shields.io/badge/Open%20to-Opportunities-2EA44F?style=for-the-badge" alt="Open to opportunities" />
 </p>
 
 ---
 
-# 👨‍💻 About Me
+## 👨‍💻 About Me
 
-I'm a **Junior Software Developer** based in **Terrassa, Barcelona 🇪🇸**, and a graduate in **Multiplatform Application Development (DAM)** at **Stucom Pelai**.
+I'm a **Junior Software Developer** from **Terrassa, Barcelona 🇪🇸**. I graduated in **Multiplatform Application Development (DAM)** and I'm now studying the **Master's in Artificial Intelligence & Big Data** at **Stucom Pelai**.
 
-I enjoy building projects from the ground up, from **mobile applications and backend systems** to **online games and interactive experiences**.
+I like building things end to end: from **Android apps and Spring Boot APIs** to **machine learning models, data pipelines and browser games** that people can actually play.
 
-My main interests currently include:
+- 🔭 **Currently:** a data-center site viability model and a delivery-route optimiser, both in Python
+- 🌱 **Learning:** machine learning, data engineering, Docker & monitoring
+- 🎮 **For fun:** designing narrative and puzzle games for the web
+- 🌍 **Languages:** Spanish · Catalan · English
 
-> 📱 Mobile Development  
-> ⚙️ Backend & APIs  
-> 🗄️ Databases & Data Management  
-> 🎮 Game Development  
-> 🤖 Artificial Intelligence & Big Data  
+---
 
-# 🚀 Featured Projects
+## 🤖 AI & Data Projects
 
 <table>
 <tr>
+<td colspan="2" valign="top">
 
-<td width="50%" valign="top">
+### 🏢 CPD Site Optimizer
+**Master's project · team of 3 · 🚧 in progress**
 
-## 🕹️ ROOM 404
+Big Data platform that evaluates **where in Spain it makes sense to build a data center**, crossing energy, climate, water, demographic, economic and infrastructure data for every municipality.
 
-### Final DAM Project
+- Ingestion from public sources (INE, SEPE, REE, AEMET, OpenStreetMap, PeeringDB…)
+- **Bronze → Silver → Gold** data lake with Parquet and **DuckDB**
+- Viability classifier comparing logistic regression, Random Forest and gradient boosting, plus a **municipality ranking**
+- Exploratory dashboard and scenario simulator in **Streamlit**
 
-A full-stack mobile experience that transforms the user's device into a fictional and interactive operating system.
+`Python` · `pandas` · `DuckDB` · `scikit-learn` · `Streamlit` · `Plotly`
 
-It combines **storytelling, puzzles and hardware-based mechanics**.
-
-### ✨ Highlights
-
-🔐 Authentication and user management
-
-🧩 Interactive puzzles and challenges
-
-📈 Progression and ranking systems
-
-📱 Device integration
-
-⚡ Accelerometer and charging-state detection
-
-🧪 API testing with Postman
-
-### 🛠️ Tech
-
-`Kotlin` · `Jetpack Compose` · `Java`
-
-`Spring Boot` · `REST API` · `JWT`
-
-### 🔗 Repository
-
-[Frontend →](https://github.com/EricRodriguezRojo/Cocky_Camel_Room404_FE)
-
-[Backend →](https://github.com/EricRodriguezRojo/Cocky_Camel_Room404_BE)
+[**View repository →**](https://github.com/Kiddgoby/CPD-Site-Optimizer)
 
 </td>
-
+</tr>
+<tr>
 <td width="50%" valign="top">
 
-## 📱 BERGANTS
+### 🚚 IA Delivery Routes
+**Master's project · team of 3**
 
-### Android Application
+Delivery-planning platform for perishable goods. It calculates **optimal routes** from Mataró to customers in Spain, Portugal and Andorra and the **minimum truck fleet** needed so no order expires.
 
-An Android application designed to facilitate the management and organization of a **colla castellera**.
+- Capacitated VRP with time windows (CVRPTW)
+- Real road distances with **OSRM**
+- Bronze → Gold data layers from a MySQL database
+- Interactive simulator in **Streamlit** + tests
 
-### ✨ Highlights
+`Python` · `pandas` · `Streamlit` · `OSRM` · `MySQL` · `pytest`
 
-👥 Member management
-
-📅 Rehearsals and performances
-
-✅ Attendance tracking
-
-🚌 Transportation organization
-
-📰 News and information
-
-🔐 Role-based functionality
-
-### 🛠️ Tech
-
-`Java` · `Android Studio`
-
-`Firebase Authentication`
-
-`Cloud Firestore`
-
-`Cloud Storage`
-
-### 🔗 Repository
-
-[View Project →](https://github.com/marcfg2002/AppBergans)
+[**View repository →**](https://github.com/marcfg2002/IA-Delivery-Routes)
 
 </td>
+<td width="50%" valign="top">
 
+### 🎬 IMDb Score Predictor
+**Machine learning**
+
+Predicts a movie's **IMDb rating** from its metadata (year, runtime, votes, awards, genre) and compares several approaches side by side.
+
+- Decision Tree, **Random Forest** and **MLP** neural network
+- Rule-based **expert system** for comparison
+- Evaluation with MAE, R² and OOB score
+- Streamlit app, deployable on Render
+
+`Python` · `scikit-learn` · `pandas` · `Streamlit`
+
+[**View repository →**](https://github.com/marcfg2002/IMDB-SCORE-PREDICTOR)
+
+</td>
 </tr>
 </table>
 
 ---
 
-## 🐉 DRAGON GOLD RUN
+## 🎮 Games You Can Play in Your Browser
 
-> ### 2D Online Game · Unity · C# · Multiplayer
+| Game | What it is | Play |
+|---|---|---|
+| 🔎 **Alba no contesta** | Investigation game: search a missing girl's laptop and connect the clues to solve the case | [▶️ Play](https://marcfg2002.github.io/alba-no-contesta/) · [Code](https://github.com/marcfg2002/alba-no-contesta) |
+| 🕯️ **Mansión Medianoche** | Logic-deduction detective puzzles, installable as a mobile app (PWA) | [▶️ Play](https://marcfg2002.github.io/mansion-medianoche/) · [Code](https://github.com/marcfg2002/mansion-medianoche) |
+| 🍳 **Guerra de Fogones** | Restaurant idle game where you compete with rival restaurants on price (Three.js, PWA) | [▶️ Play](https://marcfg2002.github.io/guerra-de-fogones/) · [Code](https://github.com/marcfg2002/guerra-de-fogones) |
 
-A 2D game developed with Unity featuring **online systems, data persistence and multiplayer functionality**.
+---
+
+## 📱 Software Development Projects
 
 <table>
 <tr>
-<td>
+<td width="50%" valign="top">
 
-🎮 **Gameplay**
+### 🕹️ ROOM 404
+**Final DAM project · team**
 
-Movement, combat, enemies and collectibles.
+Full-stack mobile experience that turns your phone into a fictional operating system, mixing storytelling, puzzles and hardware mechanics (accelerometer, charging state).
 
-</td>
+`Kotlin` · `Jetpack Compose` · `Spring Boot` · `JWT`
 
-<td>
-
-🔐 **Accounts**
-
-Player registration and login systems.
+[Frontend](https://github.com/EricRodriguezRojo/Cocky_Camel_Room404_FE) · [Backend](https://github.com/EricRodriguezRojo/Cocky_Camel_Room404_BE)
 
 </td>
+<td width="50%" valign="top">
 
-<td>
+### 🏥 HOSPITAL NURSE API
+**Backend · team**
 
-💾 **Persistence**
+REST API for hospital nurses to manage staff and record **patients' vital signs** during visits, with login, a shared cloud MySQL database and automated tests.
 
-Server-side save and load systems.
+`Spring Boot` · `Hibernate` · `MySQL` · `GitHub Actions CI`
+
+[View repository](https://github.com/EricRodriguezRojo/Cocky_Camel_Hospital)
 
 </td>
 </tr>
-
 <tr>
-<td>
+<td width="50%" valign="top">
 
-🏆 **Rankings**
+### 📱 BERGANTS
+**Android app**
 
-Global ranking system.
+App to run a **colla castellera**: members, rehearsals and performances, attendance, transport and news, with role-based access.
 
-</td>
+`Java` · `Android` · `Firebase Auth` · `Firestore`
 
-<td>
-
-🔓 **Progression**
-
-Level unlock and progression systems.
+[View repository](https://github.com/marcfg2002/AppBergans)
 
 </td>
+<td width="50%" valign="top">
 
-<td>
+### 🐉 DRAGON GOLD RUN
+**2D online game**
 
-🌐 **Multiplayer**
+Unity game with accounts, server-side saves, global ranking, level progression and host/client multiplayer.
 
-Host/client architecture and synchronization.
+`Unity` · `C#` · `Networking`
+
+[View repository](https://github.com/marcfg2002/DragonGoldRun)
 
 </td>
 </tr>
 </table>
 
-<p>
-  <img src="https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/Networking-4285F4?style=for-the-badge" />
-</p>
-
-🔗 **[View Repository →](https://github.com/marcfg2002/DragonGoldRun)**
+Also: [🐳 Docker monitoring stack](https://github.com/marcfg2002/practica-docker-monitorizacion) with Prometheus, Node Exporter and Grafana.
 
 ---
 
-# 💻 Tech Stack
+## 💻 Tech Stack
 
-### 👨‍💻 Programming Languages
-
+**Languages**
 <p>
-<img src="https://skillicons.dev/icons?i=java,kotlin,cs,python,php,sql" />
+  <img src="https://skillicons.dev/icons?i=python,java,kotlin,cs,js,php,html,css" alt="Languages" />
 </p>
 
-### 📱 Application Development
-
+**AI, Data & Databases**
 <p>
-<img src="https://skillicons.dev/icons?i=androidstudio,flutter,spring,unity" />
+  <img src="https://skillicons.dev/icons?i=sklearn,mysql,postgres,mongodb,firebase" alt="Data" />
+  <br/>
+  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB" />
+  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly" />
 </p>
 
-### 🗄️ Databases & Cloud
-
+**Apps, Backend & Games**
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,firebase" />
+  <img src="https://skillicons.dev/icons?i=androidstudio,flutter,spring,unity,threejs" alt="Frameworks" />
 </p>
 
-### 🛠️ Tools & Design
-
+**DevOps & Tools**
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,figma" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,grafana,prometheus,postman,figma" alt="Tools" />
 </p>
 
 ---
 
-# 🎓 What I Studied at Stucom
+## 🎓 Education & Experience
 
-During my **Higher Technician in Multiplatform Application Development (DAM)** at **Stucom Pelai**, I developed knowledge across different areas of software development.
+| | |
+|---|---|
+| 🤖 **Master's in Artificial Intelligence & Big Data** (official VET specialisation course, 600 h) | Stucom Pelai, Barcelona · 2026 – 2027 · *in progress* |
+| 🎓 **Higher Technician in Multiplatform App Development (DAM)** | Stucom Pelai, Barcelona · Graduated 2026 |
+| 🇩🇪 **Programming Internship — HTS Electronic** | Filsum, Germany · 2023 |
 
-<table>
-<tr>
+<details open>
+<summary><b>🤖 What I'm studying in the AI & Big Data Master's</b></summary>
+<br/>
 
-<td width="50%" valign="top">
+| Module | Applied in |
+|---|---|
+| AI Models · Machine Learning Systems · AI Programming | [IMDb Score Predictor](https://github.com/marcfg2002/IMDB-SCORE-PREDICTOR), [CPD Site Optimizer](https://github.com/Kiddgoby/CPD-Site-Optimizer) |
+| Big Data Systems · Applied Big Data | [CPD Site Optimizer](https://github.com/Kiddgoby/CPD-Site-Optimizer), [IA Delivery Routes](https://github.com/marcfg2002/IA-Delivery-Routes) |
+| AI & Big Data Project | Four real-world cases: data-center energy viability, AI medical diagnosis, financial prediction & classification, and AI delivery-route optimisation |
 
-### 💻 Software Development
+</details>
 
-- Object-Oriented Programming
-- Structured & Modular Programming
-- Java
-- Kotlin
-- C#
-- Python
-- PHP
-- Software Architecture
-- File Management & Persistence
+<details>
+<summary><b>📚 What I learned in DAM (click to expand)</b></summary>
+<br/>
 
-</td>
+- **Software development:** OOP, modular programming, software architecture, file handling and persistence (Java, Kotlin, C#, Python, PHP)
+- **Databases:** SQL, MySQL, PostgreSQL, MongoDB, object-relational databases, Hibernate, database design
+- **Mobile & UI:** Android, Flutter & Dart, multimedia apps, usability & accessibility, UI/UX with Figma, design thinking
+- **Systems & backend:** Spring Boot, REST APIs, web services, multithreading, sockets, ERP/CRM with Odoo
+- **Game development:** Unity, 2D games, multiplayer networking, game architecture
+- **Professional:** Git, teamwork, testing with Postman, entrepreneurship
 
-<td width="50%" valign="top">
-
-### 🗄️ Databases & Data
-
-- SQL
-- MySQL
-- PostgreSQL
-- MongoDB
-- Object-Relational Databases
-- Database Design
-- Hibernate
-- Data Persistence
-- Big Data Fundamentals
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-### 📱 Mobile & Multimedia
-
-- Android Development
-- Flutter & Dart
-- Multimedia Applications
-- User Interface Development
-- Usability & Accessibility
-- UI/UX Design
-- Figma
-- Design Thinking
-
-</td>
-
-<td width="50%" valign="top">
-
-### ⚙️ Systems & Backend
-
-- Spring Boot
-- REST APIs
-- ERP & CRM Systems
-- Odoo
-- Web Services
-- Multithreading & Processes
-- Networking & Sockets
-- System Configuration
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-### 🎮 Game Development
-
-- Unity
-- C#
-- 2D Game Development
-- Multiplayer Systems
-- Networking
-- Game Architecture
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🧩 Professional Development
-
-- Git & Version Control
-- Team Projects
-- Software Testing
-- Postman
-- Project Development
-- Business & Entrepreneurship
-
-</td>
-
-</tr>
-</table>
+</details>
 
 ---
-
-# 🎓 Education
-
-### 🎓 Higher Technician in Multiplatform Application Development
-
-**Stucom Pelai · Barcelona**
-
-Graduated in **2026**
-
----
-
-### 🤖 Master's in Artificial Intelligence & Big Data
-
-**Stucom Pelai · Barcelona**
-
-Starting **September 2026**
 
 <p align="center">
   <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/marcfg2002/marcfg2002/output/github-contribution-grid-snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/marcfg2002/marcfg2002/output/github-contribution-grid-snake.svg"
-    />
-    <img
-      alt="GitHub contribution snake animation"
-      src="https://raw.githubusercontent.com/marcfg2002/marcfg2002/output/github-contribution-grid-snake.svg"
-    />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marcfg2002/marcfg2002/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marcfg2002/marcfg2002/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/marcfg2002/marcfg2002/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
 
----
-
-# 🌍 International Experience
-
-### 🇩🇪 HTS Electronic — Filsum, Germany
-
-**Programming Internship · 2023**
-
-Professional experience in an international environment, working with software development and business data management systems.
-
----
-
-# 📫 Let's Connect
-
 <p align="center">
-
-<a href="mailto:marcfg2002@gmail.com">
-  <img src="https://img.shields.io/badge/Email-marcfg2002%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<a href="https://github.com/marcfg2002">
-  <img src="https://img.shields.io/badge/GitHub-marcfg2002-181717?style=for-the-badge&logo=github" />
-</a>
-
+  <img src="https://komarev.com/ghpvc/?username=marcfg2002&label=Profile%20Views&color=36BCF7&style=flat-square" alt="Profile views" />
 </p>
 
----
-
-<p align="center">
-  <i>Thanks for visiting my profile 👋</i>
-</p>
-
+<p align="center"><i>Thanks for visiting my profile 👋</i></p>
