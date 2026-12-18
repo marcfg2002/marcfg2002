@@ -36,7 +36,7 @@ I like building things end to end: from **Android apps and Spring Boot APIs** to
 <td colspan="2" valign="top">
 
 ### 🏢 CPD Site Optimizer
-**Master's project · team of 3 · ✅ completed**
+**Master's project · team of 3**
 
 Big Data platform that evaluates **where in Spain it makes sense to build a data center**, crossing energy, climate, water, demographic, economic and infrastructure data for every municipality.
 
@@ -57,7 +57,7 @@ Big Data platform that evaluates **where in Spain it makes sense to build a data
 <td width="50%" valign="top">
 
 ### 🚚 IA Delivery Routes
-**Master's project · team of 3 · ✅ completed**
+**Master's project · team of 3**
 
 Delivery-planning platform for perishable goods. It calculates **optimal routes** from Mataró to customers in Spain, Portugal and Andorra and the **minimum truck fleet** needed so no order expires.
 
