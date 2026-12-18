@@ -22,7 +22,7 @@ I'm a **Junior Software Developer** from **Terrassa, Barcelona**. I graduated in
 
 I like building things end to end: from **Android apps and Spring Boot APIs** to **machine learning models and data pipelines**.
 
-- 🔭 **Currently:** a data-center site viability model and a delivery-route optimiser, both in Python
+- ✅ **Recently finished:** a data-center site viability platform and a delivery-route optimiser, both in Python
 - 🌱 **Learning:** machine learning and data engineering
 - 🎮 **In my free time:** small narrative and puzzle games for the web
 - 🌍 **Languages:** Spanish · Catalan · English
@@ -36,7 +36,7 @@ I like building things end to end: from **Android apps and Spring Boot APIs** to
 <td colspan="2" valign="top">
 
 ### 🏢 CPD Site Optimizer
-**Master's project · team of 3 · 🚧 in progress**
+**Master's project · team of 3 · ✅ completed**
 
 Big Data platform that evaluates **where in Spain it makes sense to build a data center**, crossing energy, climate, water, demographic, economic and infrastructure data for every municipality.
 
@@ -49,7 +49,7 @@ Big Data platform that evaluates **where in Spain it makes sense to build a data
 
 `Python` · `pandas` · `DuckDB` · `scikit-learn` · `Streamlit` · `Plotly`
 
-[**View repository →**](https://github.com/Kiddgoby/CPD-Site-Optimizer)
+[**View repository →**](https://github.com/ArnauGausachsGancedo/CPD-Site-Optimizer)
 
 </td>
 </tr>
@@ -57,7 +57,7 @@ Big Data platform that evaluates **where in Spain it makes sense to build a data
 <td width="50%" valign="top">
 
 ### 🚚 IA Delivery Routes
-**Master's project · team of 3 · 🚧 in progress**
+**Master's project · team of 3 · ✅ completed**
 
 Delivery-planning platform for perishable goods. It calculates **optimal routes** from Mataró to customers in Spain, Portugal and Andorra and the **minimum truck fleet** needed so no order expires.
 
@@ -239,8 +239,8 @@ ERP for a clothing company: users and modules, customer orders with shipments an
 
 | Module | Applied in |
 |---|---|
-| AI Models · Machine Learning Systems · AI Programming | [IMDb Score Predictor](https://github.com/marcfg2002/IMDB-SCORE-PREDICTOR), [CPD Site Optimizer](https://github.com/Kiddgoby/CPD-Site-Optimizer), [Amazon Sentiment Analysis](https://github.com/marcfg2002/Amazon-Sentiment-Analysis) |
-| Big Data Systems · Applied Big Data | [CPD Site Optimizer](https://github.com/Kiddgoby/CPD-Site-Optimizer), [IA Delivery Routes](https://github.com/marcfg2002/IA-Delivery-Routes) |
+| AI Models · Machine Learning Systems · AI Programming | [IMDb Score Predictor](https://github.com/marcfg2002/IMDB-SCORE-PREDICTOR), [CPD Site Optimizer](https://github.com/ArnauGausachsGancedo/CPD-Site-Optimizer), [Amazon Sentiment Analysis](https://github.com/marcfg2002/Amazon-Sentiment-Analysis) |
+| Big Data Systems · Applied Big Data | [CPD Site Optimizer](https://github.com/ArnauGausachsGancedo/CPD-Site-Optimizer), [IA Delivery Routes](https://github.com/marcfg2002/IA-Delivery-Routes) |
 | AI & Big Data Project | Four real-world cases: data-center energy viability, AI medical diagnosis, financial prediction & classification, and AI delivery-route optimisation |
 
 </details>
