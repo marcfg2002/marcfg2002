@@ -155,7 +155,7 @@ Android app and REST API to manage a hospital's nursing staff: login and registr
 ### 📱 BERGANTS
 **Android app · team**
 
-App to run a **colla castellera**: rehearsals and performances with attendance, members, coach seats and car-sharing, news and notifications, with admin and member roles. Modernized in 2026 to SDK 36.
+App to run a **colla castellera**: rehearsals and performances with attendance, members, coach seats and car-sharing, news and notifications, with admin and member roles. Modernized in 2026 to SDK 36, with every screen redesigned.
 
 `Kotlin` · `Android` · `Firebase Auth` · `Firestore` · `Navigation`
 
@@ -183,7 +183,7 @@ Unity platformer with accounts, cloud saves, global ranking, level progression a
 
 ERP for a clothing company: users and modules, customer orders with shipments and returns, supplier orders and inventory, with role-based access per department.
 
-👤 **My part:** the supplier-orders module (orders, garments and categories). In 2026 I upgraded it to Spring Boot 3.5, fixed its security and added the inventory and password-recovery features.
+👤 **My part:** the supplier-orders module (orders, garments and categories). In 2026 I upgraded it to Spring Boot 3.5, fixed its security, redesigned every page and added the inventory, password recovery and automated tests.
 
 `Java` · `Spring Boot` · `Spring Security` · `Thymeleaf` · `MySQL`
 
