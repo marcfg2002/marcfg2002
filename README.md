@@ -139,13 +139,13 @@ Full-stack mobile experience that turns your phone into a fictional operating sy
 ### 🏥 HOSPITAL NURSE APP
 **Full-stack · team**
 
-Android app and REST API to manage a hospital's nursing staff: login and registration, nurse directory with search, and profiles, backed by a shared cloud MySQL database and a CI pipeline.
+Android app and REST API for a hospital's nurses: a schedule without overlapping appointments, patient records with allergies, and a visit history with vital signs. Encrypted passwords, sessions, and tests on every push.
 
-👤 **My part:** the nurse REST API (create, read, update, delete and login), the GitHub Actions CI, and the login, registration, search and nurse-list screens in the app.
+👤 **My part:** the nurse REST API (create, read, update, delete and login), the GitHub Actions CI, and the login, registration, search and nurse-list screens in the app. In 2026 I redesigned the app and added the schedule, patients, visit history and secure sessions.
 
 `Kotlin` · `Jetpack Compose` · `Retrofit` · `Spring Boot` · `Hibernate` · `MySQL` · `GitHub Actions CI`
 
-[Frontend](https://github.com/EricRodriguezRojo/Cocky_Camel_FE) · [Backend](https://github.com/EricRodriguezRojo/Cocky_Camel_Hospital)
+[Frontend](https://github.com/marcfg2002/hospital-nurse-app) · [Backend](https://github.com/marcfg2002/hospital-nurse-api)
 
 </td>
 </tr>
