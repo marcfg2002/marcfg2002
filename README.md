@@ -112,6 +112,8 @@ Predicts a movie's **IMDb rating** from its metadata (year, runtime, votes, awar
 - Evaluation with MAE, R² and OOB score
 - **Streamlit** app, online on Render
 
+👤 **My part:** starting from the teacher's base, a handwritten-digit detector, I turned it into a film-rating predictor with a new dataset, training and app. I added the neural network, the expert system, the test on films with few votes and the automated tests.
+
 `Python` · `scikit-learn` · `pandas` · `Streamlit`
 
 [**▶️ Try it**](https://mflix-movie-rating-estimator.onrender.com) · [**View repository →**](https://github.com/marcfg2002/IMDB-SCORE-PREDICTOR)
