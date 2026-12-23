@@ -33,7 +33,9 @@ I like building things end to end: from **Android apps and Spring Boot APIs** to
 
 <table>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
+
+<a href="https://github.com/ArnauGausachsGancedo/CPD-Site-Optimizer"><img src="img/cpd.webp" alt="CPD Site Optimizer: map with the viability of each municipality" width="100%" /></a>
 
 ### 🏢 CPD Site Optimizer
 **Master's project · team of 3**
@@ -52,9 +54,9 @@ Big Data platform that evaluates **where in Spain it makes sense to build a data
 [**View repository →**](https://github.com/ArnauGausachsGancedo/CPD-Site-Optimizer)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
+
+<a href="https://ia-delivery-routes.onrender.com"><img src="img/delivery.webp" alt="IA Delivery Routes: truck routes on a map of Spain and Portugal" width="100%" /></a>
 
 ### 🚚 IA Delivery Routes
 **Master's project · team of 3**
@@ -70,29 +72,14 @@ Delivery-planning platform for perishable goods. It calculates **optimal routes*
 
 `Python` · `pandas` · `Streamlit` · `OSRM` · `MySQL` · `pytest`
 
-[**View repository →**](https://github.com/marcfg2002/IA-Delivery-Routes)
-
-</td>
-<td width="50%" valign="top">
-
-### 🎬 IMDb Score Predictor
-**Machine learning**
-
-Predicts a movie's **IMDb rating** from its metadata (year, runtime, votes, awards, genre) and compares several approaches side by side.
-
-- Decision Tree, **Random Forest** and **MLP** neural network
-- Rule-based **expert system** for comparison
-- Evaluation with MAE, R² and OOB score
-- Streamlit app, deployable on Render
-
-`Python` · `scikit-learn` · `pandas` · `Streamlit`
-
-[**View repository →**](https://github.com/marcfg2002/IMDB-SCORE-PREDICTOR)
+[**▶️ Try it**](https://ia-delivery-routes.onrender.com) · [**View repository →**](https://github.com/marcfg2002/IA-Delivery-Routes)
 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
+
+<a href="https://github.com/marcfg2002/Amazon-Sentiment-Analysis"><img src="img/sentiment.webp" alt="Amazon Sentiment Analysis: dashboard with the sentiment of six reviews" width="100%" /></a>
 
 ### 🛒 Amazon Sentiment Analysis
 **Master's NLP project · team**
@@ -111,6 +98,25 @@ Classifies Spanish Amazon reviews as **negative, neutral or positive** with **tr
 [**View repository →**](https://github.com/marcfg2002/Amazon-Sentiment-Analysis)
 
 </td>
+<td width="50%" valign="top">
+
+<a href="https://mflix-movie-rating-estimator.onrender.com"><img src="img/imdb.webp" alt="IMDb Score Predictor: estimated rating and model comparison" width="100%" /></a>
+
+### 🎬 IMDb Score Predictor
+**Machine learning**
+
+Predicts a movie's **IMDb rating** from its metadata (year, runtime, votes, awards, genre) and compares several approaches side by side.
+
+- Decision Tree, **Random Forest** and **MLP** neural network
+- Rule-based **expert system** for comparison
+- Evaluation with MAE, R² and OOB score
+- **Streamlit** app, online on Render
+
+`Python` · `scikit-learn` · `pandas` · `Streamlit`
+
+[**▶️ Try it**](https://mflix-movie-rating-estimator.onrender.com) · [**View repository →**](https://github.com/marcfg2002/IMDB-SCORE-PREDICTOR)
+
+</td>
 </tr>
 </table>
 
@@ -122,19 +128,7 @@ Classifies Spanish Amazon reviews as **negative, neutral or positive** with **tr
 <tr>
 <td width="50%" valign="top">
 
-### 🕹️ ROOM 404
-**Final DAM project · team**
-
-Full-stack mobile experience that turns your phone into a fictional operating system, mixing storytelling, puzzles and hardware mechanics (accelerometer, charging state).
-
-👤 **My part:** the fake OS and system-update screens (accelerometer and charger mechanics), login and registration, and moving the app's logic into ViewModels. In the API: Google login, JWT sessions, BCrypt password hashing and the ranking.
-
-`Kotlin` · `Jetpack Compose` · `Spring Boot` · `JWT`
-
-[Frontend](https://github.com/EricRodriguezRojo/Cocky_Camel_Room404_FE) · [Backend](https://github.com/EricRodriguezRojo/Cocky_Camel_Room404_BE) · [🎥 Video: demo and walkthrough (EN)](https://drive.google.com/file/d/1gZ5GRoKJUIE9CKTvATkmYlKITGP0Quy_/view)
-
-</td>
-<td width="50%" valign="top">
+<a href="https://github.com/marcfg2002/hospital-nurse-app"><img src="img/hospital.webp" alt="Hospital Nurse App: schedule, patient record and visit history" width="100%" /></a>
 
 ### 🏥 HOSPITAL NURSE APP
 **Full-stack · team**
@@ -148,35 +142,27 @@ Android app and REST API for a hospital's nurses: a schedule without overlapping
 [Frontend](https://github.com/marcfg2002/hospital-nurse-app) · [Backend](https://github.com/marcfg2002/hospital-nurse-api)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
-### 📱 BERGANTS
-**Android app · team**
+<a href="https://drive.google.com/file/d/1gZ5GRoKJUIE9CKTvATkmYlKITGP0Quy_/view"><img src="img/room404.webp" alt="Room 404: menu, fake operating system and system update" width="100%" /></a>
 
-App to run a **colla castellera**: rehearsals and performances with attendance, members, coach seats and car-sharing, news and notifications, with admin and member roles. Modernized in 2026 to SDK 36, with every screen redesigned.
+### 🕹️ ROOM 404
+**Final DAM project · team**
 
-`Kotlin` · `Android` · `Firebase Auth` · `Firestore` · `Navigation`
+Full-stack mobile experience that turns your phone into a fictional operating system, mixing storytelling, puzzles and hardware mechanics (accelerometer, charging state).
 
-[View repository](https://github.com/marcfg2002/AppBergans)
+👤 **My part:** the fake OS and system-update screens (accelerometer and charger mechanics), login and registration, and moving the app's logic into ViewModels. In the API: Google login, JWT sessions, BCrypt password hashing and the ranking.
 
-</td>
-<td width="50%" valign="top">
+`Kotlin` · `Jetpack Compose` · `Spring Boot` · `JWT`
 
-### 🐉 DRAGON GOLD RUN
-**2D online game**
-
-Unity platformer with accounts, cloud saves, global ranking, level progression and a 1v1 LAN multiplayer race.
-
-`Unity` · `C#` · `Unity Transport` · `PHP` · `MySQL`
-
-[View repository](https://github.com/marcfg2002/DragonGoldRun) · [🎥 Code walkthrough, part 1](https://youtu.be/zuDxb9kq8nA) · [part 2](https://youtu.be/knrEjpr2XFY)
+[Frontend](https://github.com/EricRodriguezRojo/Cocky_Camel_Room404_FE) · [Backend](https://github.com/EricRodriguezRojo/Cocky_Camel_Room404_BE) · [🎥 Video: demo and walkthrough (EN)](https://drive.google.com/file/d/1gZ5GRoKJUIE9CKTvATkmYlKITGP0Quy_/view)
 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
+
+<a href="https://github.com/marcfg2002/roapOK"><img src="img/roap.webp" alt="ROAP ERP: inventory" width="100%" /></a>
 
 ### 👕 ROAP ERP
 **Web ERP · team**
@@ -188,6 +174,87 @@ ERP for a clothing company: users and modules, customer orders with shipments an
 `Java` · `Spring Boot` · `Spring Security` · `Thymeleaf` · `MySQL`
 
 [View repository](https://github.com/marcfg2002/roapOK)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/marcfg2002/AppBergans"><img src="img/bergants.webp" alt="Bergants: performances, attendance and car-sharing" width="100%" /></a>
+
+### 📱 BERGANTS
+**Android app · team**
+
+App to run a **colla castellera**: rehearsals and performances with attendance, members, coach seats and car-sharing, news and notifications, with admin and member roles. Modernized in 2026 to SDK 36, with every screen redesigned.
+
+`Kotlin` · `Android` · `Firebase Auth` · `Firestore` · `Navigation`
+
+[View repository](https://github.com/marcfg2002/AppBergans)
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🎮 Games
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/marcfg2002/DragonGoldRun"><img src="img/dragon.webp" alt="Dragon Gold Run" width="100%" /></a>
+
+### 🐉 DRAGON GOLD RUN
+**2D online game**
+
+Unity platformer with accounts, cloud saves, global ranking, level progression and a 1v1 LAN multiplayer race.
+
+`Unity` · `C#` · `Unity Transport` · `PHP` · `MySQL`
+
+[View repository](https://github.com/marcfg2002/DragonGoldRun) · [🎥 Code walkthrough, part 1](https://youtu.be/zuDxb9kq8nA) · [part 2](https://youtu.be/knrEjpr2XFY)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://marcfg2002.github.io/alba-no-contesta/"><img src="img/alba.webp" alt="Alba no contesta: main menu" width="100%" /></a>
+
+### 🔎 ALBA NO CONTESTA
+**Web game · solo**
+
+Investigation game: dig through a missing student's laptop, question eight suspects and connect the clues to solve the case.
+
+`JavaScript` · `HTML` · `CSS`
+
+[**▶️ Play**](https://marcfg2002.github.io/alba-no-contesta/) · [Code](https://github.com/marcfg2002/alba-no-contesta)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://marcfg2002.github.io/mansion-medianoche/"><img src="img/mansion.webp" alt="Mansión Medianoche: case and puzzles" width="100%" /></a>
+
+### 🕯️ MANSIÓN MEDIANOCHE
+**Web game · solo**
+
+Logic-deduction detective puzzles with chapters, a daily case and achievements. Installs on the phone like an app.
+
+`JavaScript` · `PWA`
+
+[**▶️ Play**](https://marcfg2002.github.io/mansion-medianoche/) · [Code](https://github.com/marcfg2002/mansion-medianoche)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://marcfg2002.github.io/guerra-de-fogones/"><img src="img/fogones.webp" alt="Guerra de Fogones: restaurant" width="100%" /></a>
+
+### 🍳 GUERRA DE FOGONES
+**Web game · solo**
+
+3D restaurant idle game where you grow your kitchen and beat rival restaurants on price.
+
+`JavaScript` · `Three.js` · `PWA`
+
+[**▶️ Play**](https://marcfg2002.github.io/guerra-de-fogones/) · [Code](https://github.com/marcfg2002/guerra-de-fogones)
 
 </td>
 </tr>
@@ -255,22 +322,6 @@ ERP for a clothing company: users and modules, customer orders with shipments an
 - **Systems & backend:** Spring Boot, REST APIs, web services, multithreading, sockets, ERP/CRM with Odoo
 - **Game development:** Unity, 2D games, multiplayer networking, game architecture
 - **Professional:** Git, teamwork, testing with Postman, entrepreneurship
-
-</details>
-
----
-
-## 🎲 Side Projects
-
-<details>
-<summary><b>🎮 Hobby: small web games I make in my free time (click to expand)</b></summary>
-<br/>
-
-| Game | What it is | Links |
-|---|---|---|
-| 🔎 **Alba no contesta** | Investigation game: dig through a missing student's laptop, question eight suspects and connect the clues to solve the case | [▶️ Play](https://marcfg2002.github.io/alba-no-contesta/) · [Code](https://github.com/marcfg2002/alba-no-contesta) |
-| 🕯️ **Mansión Medianoche** | Logic-deduction detective puzzles with chapters, a daily case and achievements (PWA) | [▶️ Play](https://marcfg2002.github.io/mansion-medianoche/) · [Code](https://github.com/marcfg2002/mansion-medianoche) |
-| 🍳 **Guerra de Fogones** | 3D restaurant idle game where you beat rival restaurants on price, built with Three.js (PWA) | [▶️ Play](https://marcfg2002.github.io/guerra-de-fogones/) · [Code](https://github.com/marcfg2002/guerra-de-fogones) |
 
 </details>
 
